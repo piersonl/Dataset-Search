@@ -1,0 +1,7 @@
+collection/
+dense_cache_*.npz
+__pycache__/
+*.tmp
+kaggle.json
+.env
+testing.ipynb

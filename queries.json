@@ -1,0 +1,36 @@
+[
+  {"id": 1, "topic": "housing", "level": "vague", "query": "housing data", "narrative": "A student starting a project on the housing market who hasn't decided what to look at and just wants to see what exists."},
+  {"id": 2, "topic": "housing", "level": "vague", "query": "real estate", "narrative": "Someone curious about property data in general, with no particular city, price range, or question in mind yet."},
+  {"id": 3, "topic": "housing", "level": "pointed", "query": "housing prices over multiple years", "narrative": "A student who wants to model how home prices change over time, so a single-year snapshot is not enough."},
+  {"id": 4, "topic": "housing", "level": "pointed", "query": "apartment prices by city", "narrative": "An analyst comparing what apartments cost across cities, who needs listing-level prices with a location column."},
+  {"id": 5, "topic": "housing", "level": "specific", "query": "house sales in King County Washington with bedrooms and square footage", "narrative": "A student building a price regression model who wants Seattle-area sales with the usual house features."},
+  {"id": 6, "topic": "housing", "level": "specific", "query": "Zillow home value index by region and month", "narrative": "A researcher who wants Zillow's monthly home value series by region to look at long-run trends."},
+
+  {"id": 7, "topic": "covid", "level": "vague", "query": "covid", "narrative": "Someone exploring pandemic data for a class assignment with no particular angle in mind."},
+  {"id": 8, "topic": "covid", "level": "vague", "query": "pandemic data", "narrative": "A person who wants to see what datasets exist about the pandemic, without picking cases, vaccines, or economics yet."},
+  {"id": 9, "topic": "covid", "level": "pointed", "query": "covid vaccination by country", "narrative": "An analyst comparing vaccine rollout across countries for a short report."},
+  {"id": 10, "topic": "covid", "level": "pointed", "query": "covid tweets for sentiment analysis", "narrative": "An NLP student who needs text posts about covid to practice sentiment classification."},
+  {"id": 11, "topic": "covid", "level": "specific", "query": "COVID-19 cases in India by state", "narrative": "A data journalist mapping the outbreak in India who needs state-level case counts."},
+  {"id": 12, "topic": "covid", "level": "specific", "query": "chest x-ray images for covid detection", "narrative": "A student building an image classifier who needs labeled chest x-rays that include covid cases."},
+
+  {"id": 13, "topic": "climate", "level": "vague", "query": "weather data", "narrative": "A hobbyist who wants to practice time series analysis and thinks weather would be a fun topic."},
+  {"id": 14, "topic": "climate", "level": "vague", "query": "air pollution", "narrative": "Someone interested in air quality who hasn't decided on a place or pollutant."},
+  {"id": 15, "topic": "climate", "level": "pointed", "query": "daily rainfall and temperature records for a US city", "narrative": "A student forecasting local weather who needs a long daily record for one place."},
+  {"id": 16, "topic": "climate", "level": "pointed", "query": "carbon emissions by country", "narrative": "A student plotting how national emissions have changed, who needs country-level figures over many years."},
+  {"id": 17, "topic": "climate", "level": "specific", "query": "PM2.5 air quality in Chinese cities with weather conditions", "narrative": "A researcher modeling how weather affects fine particle pollution in several Chinese cities."},
+  {"id": 18, "topic": "climate", "level": "specific", "query": "air pollution measurements in Seoul by district and hour", "narrative": "An analyst who needs hourly pollutant readings broken out by district in Seoul."},
+
+  {"id": 19, "topic": "media", "level": "vague", "query": "music", "narrative": "A student who likes music and wants any dataset they could build a recommender or analysis around."},
+  {"id": 20, "topic": "media", "level": "vague", "query": "movies", "narrative": "Someone building a first portfolio project who wants something fun and familiar."},
+  {"id": 21, "topic": "media", "level": "pointed", "query": "spotify songs with audio features like danceability and popularity", "narrative": "A student clustering songs by features like tempo and energy, so they need per-track numeric attributes."},
+  {"id": 22, "topic": "media", "level": "pointed", "query": "netflix movies and tv shows with release year and genre", "narrative": "Someone analyzing how Netflix's catalog changed over time, who needs titles with year and genre columns."},
+  {"id": 23, "topic": "media", "level": "specific", "query": "song lyrics by genre for text analysis", "narrative": "An NLP student comparing vocabulary across music genres who needs full lyrics labeled by genre."},
+  {"id": 24, "topic": "media", "level": "specific", "query": "League of Legends ranked match statistics", "narrative": "A gamer building a win-prediction model who needs per-match stats from ranked games."},
+
+  {"id": 25, "topic": "stock market", "level": "vague", "query": "stock market data", "narrative": "A beginner who wants to try some finance modeling and needs a starting dataset."},
+  {"id": 26, "topic": "stock market", "level": "vague", "query": "trading data", "narrative": "Someone curious about market data who hasn't decided between prices, news, or something else."},
+  {"id": 27, "topic": "stock market", "level": "pointed", "query": "S&P 500 company stock prices history", "narrative": "Someone backtesting a simple strategy on large US companies who needs multi-year price history per ticker."},
+  {"id": 28, "topic": "stock market", "level": "pointed", "query": "stock market news headlines for predicting price movement", "narrative": "An NLP student who wants to test whether news text predicts market moves, so they need headlines linked to prices."},
+  {"id": 29, "topic": "stock market", "level": "specific", "query": "NSE India stock prices", "narrative": "An analyst working on Indian equities who needs historical prices for stocks listed on the National Stock Exchange."},
+  {"id": 30, "topic": "stock market", "level": "specific", "query": "Dow Jones index at 1-minute resolution", "narrative": "A quant student studying intraday behavior who needs minute-level data for the Dow Jones."}
+]

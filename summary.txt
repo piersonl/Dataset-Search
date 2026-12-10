@@ -1,0 +1,61 @@
+600 datasets (570 with notebook text), 30 queries.
+
+30 of 30 queries fully judged.
+
+Mean nDCG@10, full collection
+system                         all     vague   pointed  specific
+BM25 | R1 title+desc         0.782     0.798     0.702     0.846
+BM25 | R2 +columns           0.788     0.790     0.726     0.849
+BM25 | R3 +sample rows       0.774     0.782     0.728     0.811
+BM25 | R4 +notebooks         0.761     0.813     0.664     0.806
+Dense | R1 title+desc        0.815     0.885     0.718     0.843
+Dense | R2 +columns          0.816     0.872     0.718     0.857
+Dense | R3 +sample rows      0.823     0.898     0.713     0.857
+Dense | R4 +notebooks        0.807     0.895     0.680     0.847
+
+Mean nDCG@10, notebook subset only (570 datasets)
+system                         all     vague   pointed  specific
+BM25 | R1 title+desc         0.790     0.798     0.719     0.853
+BM25 | R2 +columns           0.795     0.794     0.741     0.849
+BM25 | R3 +sample rows       0.786     0.786     0.749     0.824
+BM25 | R4 +notebooks         0.771     0.809     0.681     0.824
+Dense | R1 title+desc        0.816     0.885     0.726     0.838
+Dense | R2 +columns          0.817     0.872     0.726     0.853
+Dense | R3 +sample rows      0.821     0.898     0.716     0.849
+Dense | R4 +notebooks        0.807     0.895     0.687     0.840
+
+Queries where adding a field changed nDCG the most (full collection)
+
+  BM25: R1 title+desc -> R2 +columns
+    helped +0.14  [pointed] carbon emissions by country
+    helped +0.09  [pointed] covid tweets for sentiment analysis
+
+  BM25: R2 +columns -> R3 +sample rows
+    helped +0.15  [pointed] spotify songs with audio features like danceability and popularity
+    helped +0.13  [pointed] housing prices over multiple years
+    hurt   -0.23  [specific] PM2.5 air quality in Chinese cities with weather conditions
+    hurt   -0.14  [pointed] apartment prices by city
+
+  BM25: R3 +sample rows -> R4 +notebooks
+    helped +0.18  [vague] stock market data
+    helped +0.13  [vague] pandemic data
+    hurt   -0.29  [pointed] housing prices over multiple years
+    hurt   -0.16  [pointed] covid tweets for sentiment analysis
+
+  Dense: R1 title+desc -> R2 +columns
+    helped +0.13  [specific] Zillow home value index by region and month
+    helped +0.08  [vague] pandemic data
+    hurt   -0.21  [vague] weather data
+    hurt   -0.08  [vague] music
+
+  Dense: R2 +columns -> R3 +sample rows
+    helped +0.14  [vague] music
+    helped +0.06  [vague] covid
+    hurt   -0.10  [pointed] S&P 500 company stock prices history
+    hurt   -0.05  [specific] house sales in King County Washington with bedrooms and square footage
+
+  Dense: R3 +sample rows -> R4 +notebooks
+    hurt   -0.11  [specific] song lyrics by genre for text analysis
+    hurt   -0.09  [pointed] carbon emissions by country
+
+Wrote results_per_query.csv and qrels.txt
