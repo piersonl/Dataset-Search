@@ -25,7 +25,9 @@
       "juhibhojani/house-price": 2,
       "altavish/boston-housing-dataset": 1,
       "tahmidmir/realeastate": 3,
-      "dansbecker/melbourne-housing-snapshot": 3
+      "dansbecker/melbourne-housing-snapshot": 3,
+      "goldenoakresearch/us-household-income-stats-geo-locations": 0,
+      "anthonypino/melbourne-housing-market": 3
     }
   },
   "2": {
@@ -50,7 +52,10 @@
       "dansbecker/melbourne-housing-snapshot": 2,
       "tahmidmir/realeastate": 3,
       "aravinii/house-price-prediction-treated-dataset": 3,
-      "altavish/boston-housing-dataset": 1
+      "altavish/boston-housing-dataset": 1,
+      "shashanknecrothapa/ames-housing-dataset": 3,
+      "shree1992/housedata": 3,
+      "anthonypino/melbourne-housing-market": 3
     }
   },
   "3": {
@@ -84,7 +89,11 @@
       "arunjathari/bostonhousepricedata": 1,
       "ruiqurm/lianjia": 3,
       "saurabhbadole/housing-price-data": 1,
-      "darrylljk/singapore-hdb-resale-flat-prices-2017-2024": 2
+      "darrylljk/singapore-hdb-resale-flat-prices-2017-2024": 2,
+      "debayank2024/house-price-prediction": 3,
+      "fedesoriano/the-boston-houseprice-data": 1,
+      "altavish/boston-housing-dataset": 1,
+      "zillow/rent-index": 2
     }
   },
   "4": {
@@ -175,7 +184,9 @@
       "deepcontractor/miami-housing-dataset": 1,
       "nelgiriyewithana/new-york-housing-market": 1,
       "ahmedshahriarsakib/usa-real-estate-dataset": 1,
-      "robikscube/zillow-home-value-index": 2
+      "robikscube/zillow-home-value-index": 2,
+      "htagholdings/property-sales": 1,
+      "ruchi798/housing-prices-in-metropolitan-areas-of-india": 1
     }
   },
   "7": {
@@ -209,7 +220,15 @@
       "sandhyakrishnan02/latest-covid-19-dataset-worldwide": 2,
       "kapturovalexander/covid-in-2023": 3,
       "bhanupratapbiswas/covid-19-novel-coronavirus-2019": 2,
-      "imdevskp/corona-virus-report": 3
+      "imdevskp/corona-virus-report": 3,
+      "ardisragen/indonesia-coronavirus-cases": 3,
+      "mpwolke/cusersmarildownloadsexposurecsv": 3,
+      "chitrakumari25/corona-virus-latest-data-2023": 3,
+      "unanimad/corona-virus-brazil": 3,
+      "kalilurrahman/covid19-coronavirus-dataset-by-owid": 3,
+      "anandhuh/covid19-in-world-countrieslatest-data": 3,
+      "anandhuh/latest-covid19-india-statewise-data": 3,
+      "lisphilar/covid19-dataset-in-japan": 3
     }
   },
   "8": {
@@ -240,7 +259,20 @@
       "blurredmachine/are-your-employees-burning-out": 0,
       "imdevskp/hiv-aids-dataset": 0,
       "imdevskp/covid19-corona-virus-india-dataset": 3,
-      "carlaoliveira/country-data-on-covid19": 2
+      "carlaoliveira/country-data-on-covid19": 2,
+      "imdevskp/ebola-outbreak-20142016-complete-dataset": 2,
+      "hendratno/covid19-indonesia": 3,
+      "pranjalverma08/coronavirus-covid19-indepth-dataset": 3,
+      "riqulaziz/case-vaccination-covid19-indonesia-dataset": 3,
+      "michau96/restaurant-business-rankings-2020": 0,
+      "rinichristy/covid19-coronavirus-pandemic": 3,
+      "andrewmvd/cyberbullying-classification": 0,
+      "priteshraj10/covid-vaccination-all-countries-data": 3,
+      "abdoomoh/daily-covid-19-data-2020-2024": 3,
+      "olaflundstrom/vaccination-against-covid-19": 3,
+      "andrewmvd/data-analyst-jobs": 0,
+      "mpwolke/cusersmarildownloadsanxietycsv": 0,
+      "ikiulian/global-hospital-beds-capacity-for-covid19": 3
     }
   },
   "9": {
@@ -270,7 +302,10 @@
       "fedesoriano/coronavirus-covid19-vaccinations-data": 3,
       "headsortails/covid19-tracking-germany": 1,
       "sinakaraji/covid-vaccination-vs-death": 1,
-      "olaflundstrom/vaccination-against-covid-19": 3
+      "olaflundstrom/vaccination-against-covid-19": 3,
+      "digvijaysinhgohil/covid19-data-deaths-and-vaccinations": 3,
+      "anandhuh/covid19-india-statewise-vaccine-data": 2,
+      "imdevskp/corona-virus-report": 1
     }
   },
   "10": {
@@ -295,7 +330,8 @@
       "gpreda/all-covid19-vaccines-tweets": 3,
       "smid80/coronavirus-covid19-tweets": 3,
       "omermetinn/tweets-about-the-top-companies-from-2015-to-2020": 1,
-      "allen-institute-for-ai/CORD-19-research-challenge": 1
+      "allen-institute-for-ai/CORD-19-research-challenge": 1,
+      "pratyushpuri/financial-news-market-events-dataset-2025": 1
     }
   },
   "11": {
@@ -326,7 +362,9 @@
       "sudalairajkumar/novel-corona-virus-2019-dataset": 1,
       "vinitshah0110/covid19-india": 3,
       "roche-data-science-coalition/uncover": 2,
-      "lisphilar/covid19-dataset-in-japan": 1
+      "lisphilar/covid19-dataset-in-japan": 1,
+      "iamhungundji/covid19-symptoms-checker": 1,
+      "themrityunjaypathak/covid-cases-and-deaths-worldwide": 1
     }
   },
   "12": {
@@ -346,7 +384,34 @@
       "prashant268/chest-xray-covid19-pneumonia": 3,
       "smid80/coronavirus-covid19-tweets": 0,
       "hgunraj/covidxct": 3,
-      "pranavraikokte/covid19-image-dataset": 3
+      "pranavraikokte/covid19-image-dataset": 3,
+      "andrewmvd/cyberbullying-classification": 0,
+      "hmavrodiev/london-bike-sharing-dataset": 0,
+      "imdevskp/sars-outbreak-2003-complete-dataset": 0,
+      "sudalairajkumar/novel-corona-virus-2019-dataset": 1,
+      "jamzing/sars-coronavirus-accession": 1,
+      "rinichristy/covid19-coronavirus-pandemic": 1,
+      "iamsouravbanerjee/covid19-dataset-world-and-continent-wise": 1,
+      "olaflundstrom/vaccination-against-covid-19": 1,
+      "kapturovalexander/covid-in-2023": 1,
+      "headsortails/covid19-tracking-germany": 1,
+      "ardisragen/indonesia-coronavirus-cases": 1,
+      "patricklford/covid-19": 1,
+      "koryto/countryinfo": 1,
+      "vinitshah0110/covid19-india": 1,
+      "whenamancodes/covid-19-coronavirus-pandemic-dataset": 1,
+      "bhanupratapbiswas/covid-19-novel-coronavirus-2019": 1,
+      "unanimad/corona-virus-brazil": 1,
+      "imdevskp/corona-virus-report": 1,
+      "niharika41298/gym-exercise-data": 0,
+      "koayhongvin/malaysia-vaccination-progress": 1,
+      "chitrakumari25/corona-virus-latest-data-2023": 1,
+      "mbornoe/lisa-traffic-light-dataset": 0,
+      "allen-institute-for-ai/CORD-19-research-challenge": 1,
+      "neha1703/movie-genre-from-its-poster": 0,
+      "gpiosenka/sports-classification": 0,
+      "sudalairajkumar/covid19-in-usa": 1,
+      "kalilurrahman/covid19-coronavirus-dataset-by-owid": 1
     }
   },
   "13": {
@@ -373,7 +438,15 @@
       "muthuj7/weather-dataset": 3,
       "mahirkukreja/delhi-weather-data": 3,
       "nelgiriyewithana/indian-weather-repository-daily-snapshot": 3,
-      "nelgiriyewithana/global-weather-repository": 3
+      "nelgiriyewithana/global-weather-repository": 3,
+      "berkeleyearth/climate-change-earth-surface-temperature-data": 3,
+      "saurabhshahane/electricity-load-forecasting": 0,
+      "zusmani/rainfall-in-pakistan": 3,
+      "yakinrubaiat/bangladesh-weather-dataset": 3,
+      "hmavrodiev/london-bike-sharing-dataset": 0,
+      "jeanmidev/smart-meters-in-london": 0,
+      "grubenm/austin-weather": 3,
+      "waqi786/climate-change-impact-on-agriculture": 2
     }
   },
   "14": {
@@ -395,7 +468,12 @@
       "rohanrao/air-quality-data-in-india": 3,
       "shrutibhargava94/india-air-quality-data": 2,
       "ramjasmaurya/most-polluted-cities-and-countries-iqair-index": 3,
-      "bappekim/air-pollution-in-seoul": 3
+      "bappekim/air-pollution-in-seoul": 3,
+      "rajkumarpandey02/countries-by-carbon-dioxide-emissions": 3,
+      "belayethossainds/renewable-energy-world-wide-19652022": 1,
+      "thedevastator/global-fossil-co2-emissions-by-country-2002-2022": 3,
+      "mpwolke/cusersmarildownloadsdioxidecsv": 3,
+      "benhamner/sf-bay-area-bike-share": 0
     }
   },
   "15": {
@@ -427,7 +505,11 @@
       "atharvaingle/crop-recommendation-dataset": 0,
       "selfishgene/historical-hourly-weather-data": 3,
       "ardikasatria/datasettanamanpadisumatera": 1,
-      "jsphyg/weather-dataset-rattle-package": 1
+      "jsphyg/weather-dataset-rattle-package": 1,
+      "saurabhshahane/electricity-load-forecasting": 0,
+      "marklvl/bike-sharing-dataset": 0,
+      "ananthr1/weather-prediction": 2,
+      "PROPPG-PPG/hourly-weather-surface-brazil-southeast-region": 1
     }
   },
   "16": {
@@ -476,7 +558,15 @@
       "mujtabamatin/air-quality-and-pollution-assessment": 2,
       "patricklford/water-and-air-quality": 1,
       "selfishgene/historical-hourly-weather-data": 1,
-      "tahmidmir/air-quality-index-of-bangladesh-dataset": 2
+      "tahmidmir/air-quality-index-of-bangladesh-dataset": 2,
+      "smid80/weatherww2": 1,
+      "xvivancos/barcelona-data-sets": 0,
+      "fedesoriano/air-quality-data-set": 2,
+      "PROPPG-PPG/hourly-weather-surface-brazil-southeast-region": 2,
+      "budincsevity/szeged-weather": 1,
+      "hmavrodiev/london-bike-sharing-dataset": 0,
+      "marklvl/bike-sharing-dataset": 0,
+      "nicholasjhana/energy-consumption-generation-prices-and-weather": 0
     }
   },
   "18": {
@@ -502,7 +592,16 @@
       "open-aq/openaq": 1,
       "shrutibhargava94/india-air-quality-data": 1,
       "epa/epa-historical-air-quality": 1,
-      "hasibalmuzdadid/global-air-pollution-dataset": 1
+      "hasibalmuzdadid/global-air-pollution-dataset": 1,
+      "PROPPG-PPG/hourly-weather-surface-brazil-southeast-region": 1,
+      "mpwolke/cusersmarildownloadsdioxidecsv": 1,
+      "nicholasjhana/energy-consumption-generation-prices-and-weather": 1,
+      "arnabbiswas1/covid-vaccination-india-district-wise-data": 0,
+      "mvieira101/global-cost-of-living": 0,
+      "sumanthvrao/daily-climate-time-series-data": 1,
+      "kimjihoo/coronavirusdataset": 0,
+      "koustavghosh149/co2-emission-around-the-world": 1,
+      "selfishgene/historical-hourly-weather-data": 1
     }
   },
   "19": {
@@ -534,7 +633,10 @@
       "bricevergnou/spotify-recommendation": 2,
       "nolanbconaway/pitchfork-data": 3,
       "arnavvvvv/spotify-music": 3,
-      "solomonameh/spotify-music-dataset": 3
+      "solomonameh/spotify-music-dataset": 3,
+      "jessicali9530/animal-crossing-new-horizons-nookplaza-dataset": 0,
+      "muhmores/spotify-top-100-songs-of-20152019": 3,
+      "rabieelkharoua/students-performance-dataset": 0
     }
   },
   "20": {
@@ -565,7 +667,8 @@
       "harshitshankhdhar/imdb-dataset-of-top-1000-movies-and-tv-shows": 3,
       "danielgrijalvas/movies": 3,
       "shivamb/netflix-shows": 3,
-      "victorsoeiro/netflix-tv-shows-and-movies": 3
+      "victorsoeiro/netflix-tv-shows-and-movies": 3,
+      "ruchi798/tv-shows-on-netflix-prime-video-hulu-and-disney": 3
     }
   },
   "21": {
@@ -591,7 +694,10 @@
       "nadintamer/top-spotify-tracks-of-2018": 2,
       "yashdev01/spotify-tracks-dataset": 3,
       "rodolfofigueroa/spotify-12m-songs": 2,
-      "leonardopena/top50spotify2019": 1
+      "leonardopena/top50spotify2019": 1,
+      "wardabilal/spotify-global-music-dataset-20092025": 2,
+      "nelgiriyewithana/most-streamed-spotify-songs-2024": 1,
+      "muhmores/spotify-top-100-songs-of-20152019": 3
     }
   },
   "22": {
@@ -641,7 +747,15 @@
       "zaheenhamidani/ultimate-spotify-tracks-db": 1,
       "PromptCloudHQ/taylor-swift-song-lyrics-from-all-the-albums": 1,
       "carlosgdcj/genius-song-lyrics-with-language-information": 2,
-      "neisse/scrapped-lyrics-from-6-genres": 3
+      "neisse/scrapped-lyrics-from-6-genres": 3,
+      "sashankpillai/spotify-top-200-charts-20202021": 1,
+      "leonardopena/top-spotify-songs-from-20102019-by-year": 1,
+      "miroslavsabo/young-people-survey": 1,
+      "nelgiriyewithana/most-streamed-spotify-songs-2024": 1,
+      "solomonameh/spotify-music-dataset": 1,
+      "nelgiriyewithana/top-spotify-songs-2023": 1,
+      "googleai/musiccaps": 0,
+      "mrmorj/dataset-of-songs-in-spotify": 1
     }
   },
   "24": {
@@ -669,7 +783,16 @@
       "drgilermo/nba-players-stats": 0,
       "bobbyscience/league-of-legends-diamond-ranked-games-10-min": 3,
       "tanishqdublish/stock-market-predictions": 0,
-      "martinellis/nhl-game-data": 0
+      "martinellis/nhl-game-data": 0,
+      "nikdavis/steam-store-games": 1,
+      "tristan581/17k-apple-app-store-strategy-games": 1,
+      "rahulvyasm/netflix-movies-and-tv-shows": 0,
+      "datasnaek/chess": 0,
+      "gspmoreira/articles-sharing-reading-from-cit-deskdrop": 0,
+      "jamzing/sars-coronavirus-accession": 0,
+      "aaron7sun/stocknews": 0,
+      "gregorut/videogamesales": 1,
+      "nelgiriyewithana/global-youtube-statistics-2023": 0
     }
   },
   "25": {
@@ -702,7 +825,18 @@
       "camnugent/sandp500": 3,
       "abdmental01/visa-stock-dataset-unveiling-market-trends": 3,
       "tarunpaparaju/apple-aapl-historical-stock-data": 3,
-      "jakewright/9000-tickers-of-stock-market-data-full-history": 2
+      "jakewright/9000-tickers-of-stock-market-data-full-history": 2,
+      "szrlee/stock-time-series-20050101-to-20171231": 3,
+      "iamsouravbanerjee/nifty50-stocks-dataset": 3,
+      "debashis74017/stock-market-data-nifty-50-stocks-1-min-data": 3,
+      "nancyalaswad90/new-york-stock-exchange": 3,
+      "nishanthsalian/indian-stock-index-1minute-data-2008-2020": 3,
+      "asimislam/30-yrs-stock-market-data": 3,
+      "jillanisofttech/tesla-stock-price": 3,
+      "cprimozi/robinhood-stock-popularity-history": 3,
+      "pratyushpuri/financial-news-market-events-dataset-2025": 3,
+      "saketk511/2019-2024-us-stock-market-data": 3,
+      "gallo33henrique/bitcoin-btc-usd-stock-dataset": 3
     }
   },
   "26": {
@@ -735,7 +869,10 @@
       "tgtanalytics/nq-futures-1min-bar-2022-2025": 2,
       "sahilwagh/gold-stock-prices": 3,
       "daiearth22/uniqlo-fastretailing-stock-price-prediction": 3,
-      "szrlee/stock-time-series-20050101-to-20171231": 3
+      "szrlee/stock-time-series-20050101-to-20171231": 3,
+      "darkmatternet/s-and-p-500-stocks-25-years-of-data-updated-daily": 3,
+      "saketk511/2019-2024-us-stock-market-data": 3,
+      "cprimozi/robinhood-stock-popularity-history": 3
     }
   },
   "27": {
@@ -792,7 +929,9 @@
       "ehallmar/daily-historical-stock-prices-1970-2018": 1,
       "rmisra/news-headlines-dataset-for-sarcasm-detection": 2,
       "camnugent/sandp500": 1,
-      "borismarjanovic/price-volume-data-for-all-us-stocks-etfs": 1
+      "borismarjanovic/price-volume-data-for-all-us-stocks-etfs": 1,
+      "jillanisofttech/tesla-stock-price": 1,
+      "yash612/stockmarket-sentiment-dataset": 3
     }
   },
   "29": {
@@ -842,7 +981,12 @@
       "aaron7sun/stocknews": 1,
       "surajjha101/dow-jones-30-index-at-1minute-resolution": 3,
       "miguelaenlle/massive-stock-news-analysis-db-for-nlpbacktests": 1,
-      "sid321axn/gold-price-prediction-dataset": 1
+      "sid321axn/gold-price-prediction-dataset": 1,
+      "mukhazarahmad/worldwide-stock-market-indices-data": 1,
+      "szrlee/stock-time-series-20050101-to-20171231": 1,
+      "debashis74017/stock-market-data-nifty-100-stocks-5-min-data": 2,
+      "debashis74017/algo-trading-data-nifty-100-data-with-indicators": 1,
+      "isaaclopgu/coca-cola-stock-daily-updated": 1
     }
   }
 }
